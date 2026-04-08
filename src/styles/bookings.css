@@ -1,0 +1,105 @@
+.subtitle {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+/* FILTER */
+.filters {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.filters button {
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: none;
+  background: #e2e8f0;
+}
+
+.filters .active {
+  background: #16a34a;
+  color: white;
+}
+
+/* CARD */
+.booking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.booking-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+}
+
+/* LEFT */
+.left {
+  display: flex;
+  gap: 15px;
+}
+
+.avatar {
+  background: #22c55e;
+  color: white;
+  padding: 12px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.service {
+  color: #16a34a;
+  font-weight: 500;
+}
+
+.provider {
+  color: gray;
+  font-size: 13px;
+}
+
+.details {
+  margin-top: 5px;
+  display: flex;
+  gap: 15px;
+  font-size: 13px;
+  color: gray;
+}
+
+/* RIGHT */
+.right {
+  text-align: right;
+}
+
+/* STATUS */
+.status {
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  display: inline-block;
+  margin-bottom: 5px;
+}
+
+.status.confirmed {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.status.pending {
+  background: #fef9c3;
+  color: orange;
+}
+
+.status.completed {
+  background: #dcfce7;
+  color: green;
+}
+
+.status.in-progress {
+  background: #f3f4f6;
+  color: gray;
+}

@@ -1,0 +1,86 @@
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.export-btn {
+  background: #16a34a;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+}
+
+.users-controls {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.users-controls input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.filter-btn {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* USER INFO */
+.user-info {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.avatar {
+  background: #22c55e;
+  color: white;
+  padding: 10px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.sub {
+  color: gray;
+  font-size: 12px;
+}
+
+/* STATUS */
+.status {
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.status.active {
+  background: #dcfce7;
+  color: green;
+}
+
+.status.pending {
+  background: #fef9c3;
+  color: orange;
+}
+
+/* BUTTONS */
+.edit-btn {
+  margin-right: 5px;
+  background: #e2e8f0;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.delete-btn {
+  background: #fee2e2;
+  color: red;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+}

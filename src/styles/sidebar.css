@@ -1,0 +1,113 @@
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background: linear-gradient(180deg, #0f172a, #020617);
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo {
+  color: #22c55e;
+}
+
+.logo span {
+  color: white;
+}
+
+nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  margin: 8px 0;
+  color: #cbd5f5;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+nav a.active,
+nav a:hover {
+  background: #022c22;
+  color: #22c55e;
+}
+
+.logout {
+  color: red;
+  cursor: pointer;
+}
+
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #0f172a;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+/* LOGO */
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.logo-img {
+  width: 35px;
+  height: 35px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo-text span {
+  color: #22c55e;
+}
+
+/* NAV LINKS */
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  background: #1e293b;
+}
+
+/* ACTIVE LINK (LIKE IMAGE GREEN) */
+.nav-link.active {
+  background: #22c55e;
+  color: black;
+}
+
+/* LOGOUT */
+.logout {
+  margin-top: auto;
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.logout:hover {
+  color: red;
+}

@@ -1,0 +1,67 @@
+.subtitle {
+  color: gray;
+  margin-bottom: 15px;
+}
+
+/* HEADER */
+.profile-header {
+  background: linear-gradient(90deg, #16a34a, #2563eb);
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  background: white;
+  color: #16a34a;
+  font-weight: bold;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 10px;
+}
+
+/* INPUT */
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  width: 100%;
+}
+
+/* BUTTONS */
+.save-btn {
+  margin-top: 15px;
+  background: #16a34a;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+}
+
+.update-btn {
+  margin-top: 15px;
+  background: #e2e8f0;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+}
